@@ -8,7 +8,14 @@ export type CategorySlug =
   | "documents"
   | "credit-cibil"
   | "health-housing"
-  | "business";
+  | "business"
+  | "itr-tax"
+  | "epfo-pf"
+  | "consumer-complaints"
+  | "land-property"
+  | "tds-accounting"
+  | "legal-agreements"
+  | "rti-services";
 
 export interface Category {
   slug: CategorySlug | string;

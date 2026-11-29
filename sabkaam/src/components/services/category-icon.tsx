@@ -8,6 +8,13 @@ import {
   IndianRupee,
   Landmark,
   Layers,
+  Receipt,
+  Wallet,
+  ShieldCheck,
+  MapPinned,
+  Calculator,
+  Scale,
+  Search,
   type LucideIcon,
 } from "lucide-react";
 
@@ -21,6 +28,13 @@ const ICONS: Record<string, LucideIcon> = {
   "heart-pulse": HeartPulse,
   "building-2": Building2,
   layers: Layers,
+  receipt: Receipt,
+  wallet: Wallet,
+  "shield-check": ShieldCheck,
+  "map-pinned": MapPinned,
+  calculator: Calculator,
+  scale: Scale,
+  search: Search,
 };
 
 export const ICON_NAMES = Object.keys(ICONS);
